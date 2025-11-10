@@ -1,0 +1,26 @@
+name,email,status
+Alice Johnson,alice.johnson@example.com,1
+Bob Smith,bob.smith@example.com,1
+Charlie Brown,charlie.brown@example.com,0
+Diana Prince,diana.prince@example.com,1
+Ethan Hunt,ethan.hunt@example.com,1
+Fiona Clark,fiona.clark@example.com,0
+George Miller,george.miller@example.com,1
+Hannah Lee,hannah.lee@example.com,1
+Ian Wright,ian.wright@example.com,0
+Julia Roberts,julia.roberts@example.com,1
+Kevin Harris,kevin.harris@example.com,1
+Laura Adams,laura.adams@example.com,1
+Michael Scott,michael.scott@example.com,0
+Nina Turner,nina.turner@example.com,1
+Oscar Diaz,oscar.diaz@example.com,1
+Paula Green,paula.green@example.com,0
+Quentin Blake,quentin.blake@example.com,1
+Rachel Kim,rachel.kim@example.com,1
+Steven Hall,steven.hall@example.com,1
+Tina Brooks,tina.brooks@example.com,0
+Uma Patel,uma.patel@example.com,1
+Victor Stone,victor.stone@example.com,1
+Wendy Parker,wendy.parker@example.com,0
+Xavier Gomez,xavier.gomez@example.com,1
+Yvonne Cooper,yvonne.cooper@example.com,1

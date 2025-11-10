@@ -1,0 +1,4 @@
+CRITICAL - 2025-11-05 07:57:26 --> ErrorException: Cannot redeclare App\Models\PreviewModel::insertPreviewData()
+[Method: GET, Route: preview/load/5]
+in APPPATH/Models/PreviewModel.php on line 25.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
