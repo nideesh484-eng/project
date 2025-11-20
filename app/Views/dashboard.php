@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="<?= base_url('css/jquery.dataTables.min.css') ?>">
   <link rel="stylesheet" href="<?= base_url('css/all.min.css') ?>">
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2@4.1.0/dist/css/select2.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" />
 
   <style>
     .empty-error {
@@ -140,7 +140,8 @@
 <script src="<?= base_url('js/jquery.dataTables.min.js') ?>"></script>
 <script src="<?= base_url('js/jquery.validate.min.js') ?>"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0/dist/js/select2.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
 <script>
 $(function(){
   const table = $('#table').DataTable({
@@ -173,23 +174,33 @@ $(function(){
       }
     ]
   });
-  function loadChartTypes() {
-    $.getJSON("<?= base_url('charts/dropdown') ?>", function(res){
+  
+   function loadChartTypes(callback) {
+    $.ajax({
+      url: "<?= base_url('charts/dropdown') ?>",
+      type: "GET",
+      dataType: "json",
+      success: function(res) {
         let opts = '<option value="">Select chart type</option>';
         res.forEach(r => {
-            opts += `<option value="${r.id}">${r.chart_type}</option>`;
+          opts += `<option value="${r.id}">${r.chart_type}</option>`;
         });
-       
+
         $('#version_chart_type')
-    .html(opts)
-    .select2({
-        width: '100%',
-        dropdownParent: $('#myModal')
-    });
+          .html(opts)
+          .select2({
+            width: '100%',
+            dropdownParent: $('#myModal')
+          });
 
+        if (callback) callback();
+      },
+      error: function(xhr, status, error) {
+        console.error("Error loading chart types:", error);
+        showToast('error', 'Failed to load chart types');
+      }
     });
-}
-
+  }
 
   function showToast(type, message) {
     const bgClass = type ==='success' ? 'bg-success':'bg-danger';
@@ -202,9 +213,9 @@ $(function(){
       </div>
     `);
     $('#toastContainer').append(toast);
-    const bsToast = new bootstrap.Toast(toast[0],{delay:10000});
+    const bsToast = new bootstrap.Toast(toast[0],{delay:1500});
     bsToast.show();
-    toast.on('hidden.bs.toast', () => toast.remove());
+    toast.on('hidden.bs.toast', ()=> toast.remove());
   }
 
   $('#addBtn').click(() => {
@@ -222,7 +233,7 @@ $(function(){
     $('#form').validate().resetForm();
     $('input, textarea').removeClass('empty-error');
   });
-  // 
+
 $('#addChartBtn').click(() => {
     $('#chartForm')[0].reset();
     $('#chartForm').validate().resetForm();
@@ -290,76 +301,104 @@ $.validator.addMethod("lettersOnly", function(value, element) {
     return this.optional(element) || /\.(csv)$/i.test(value);
   }, "Only CSV files are allowed.");
 
-  $('#form').validate({
+ 
+$.validator.addMethod("selectRequired", function(value, element) {
+    return value && value.trim() !== "";
+}, "Please select a chart type");
+
+
+$('#version_chart_type').on('change', function () {
+    $(this).valid();
+});
+
+
+ $('#form').validate({
     rules: {
-      version_name: {
-        required: true,
-        lettersOnly: true,
-        remote: {
-          url: '<?= base_url('versions/checkName') ?>',
-          type: 'POST',
-          data: {
-            version_name: function() {
-              return $('#version_name').val().trim();
-            },
-            id: function() {
-              return $('#id').val();
+        version_name: {
+            required: true,
+            lettersOnly: true,
+            remote: {
+                url: '<?= base_url('versions/checkName') ?>',
+                type: 'POST',
+                data: {
+                    version_name: () => $('#version_name').val().trim(),
+                    id: () => $('#id').val()
+                }
             }
-          }
-        }
-      },
-      version_date: { required: true, date: true },
-      import_file: {
-        required: function() { return $('#id').val() === ''; },
-        csvOnly: true
-      },
-      notes: { required: true, minlength: 3 }
+        },
+        version_date: { required: true, date: true },
+        chart_type: { selectRequired: true },
+        import_file: {
+            required: function() { return $('#id').val() === ''; },
+            csvOnly: true
+        },
+        notes: { required: true, minlength: 3 }
     },
+
     messages: {
-      version_name: {
-        required: "Enter version name",
-        remote: "Version name already exists"
-      },
-      version_date:
-       { required: "Select version date" },
-      import_file:
-       { required: "Upload a CSV file" },
-      notes:
-       { required: "Enter notes", minlength: "Minimum 3 characters" }
+        version_name: {
+            required: "Enter version name",
+            remote: "Version name already exists"
+        },
+        version_date: { required: "Select version date" },
+        import_file: { required: "Upload a CSV file" },
+        notes: {
+            required: "Enter notes",
+            minlength: "Minimum 3 characters"
+        }
     },
+
     errorElement: "div",
     errorClass: "text-danger small mt-1",
+
+    errorPlacement: function(error, element) {
+        if (element.hasClass("select2-hidden-accessible")) {
+            error.insertAfter(element.next('.select2'));
+        } else {
+            error.insertAfter(element);
+        }
+    },
+
     highlight: function(element) {
-      const $el = $(element);
-      if ($el.val().trim() === '') $el.addClass('empty-error');
-      else $el.removeClass('empty-error');
+        if ($(element).hasClass('select2-hidden-accessible')) {
+            $(element).next('.select2').find('.select2-selection').addClass('empty-error');
+        } else {
+            $(element).addClass('empty-error');
+        }
     },
     unhighlight: function(element) {
-      $(element).removeClass('empty-error');
-    },
-    submitHandler: function(form) {
-      let formData = new FormData(form);
-      $.ajax({
-        url: '<?= base_url('versions/save') ?>',
-        type: 'POST',
-        data: formData,
-        contentType: false,
-        processData: false,
-        success: function(res) {
-          if (res.status) {
-            $('#myModal').modal('hide');
-            table.ajax.reload();
-            showToast('success', res.msg);
-          } else {
-            showToast('error', res.msg);
-          }
-        },
-        error: function() {
-          showToast('error', 'Server error, please try again later.');
+        if ($(element).hasClass('select2-hidden-accessible')) {
+            $(element).next('.select2')
+                .find('.select2-selection')
+                .removeClass('empty-error');
+        } else {
+            $(element).removeClass('empty-error');
         }
-      });
+    },
+
+    submitHandler: function(form) {
+        let formData = new FormData(form);
+        $.ajax({
+            url: '<?= base_url('versions/save') ?>',
+            type: 'POST',
+            data: formData,
+            contentType: false,
+            processData: false,
+            success: function(res) {
+                if (res.status) {
+                    $('#myModal').modal('hide');
+                    table.ajax.reload();
+                    showToast('success', res.msg);
+                } else {
+                    showToast('error', res.msg);
+                }
+            },
+            error: function() {
+                showToast('error', 'Server error, please try again later.');
+            }
+        });
     }
-  });
+});
 
   let deleteId = null;
   $('#table').on('click', '.deleteBtn', function() {
@@ -381,14 +420,19 @@ $.validator.addMethod("lettersOnly", function(value, element) {
         }
       },
       error: function() {
-        showToast('error', 'Server issue, please try later.');
+        showToast('error');
       }
     });
   });
 
   $('#table').on('click', '.editBtn', function() {
     const data = table.row($(this).parents('tr')).data();
-    loadChartTypes(); 
+
+     loadChartTypes(function() {
+        $('#version_chart_type')
+            .val(data.chart_type)  
+            .trigger('change');        
+    });
     $('#id').val(data.id);
     $('#version_name').val(data.version_name);
     $('#version_date').val(data.version_date);

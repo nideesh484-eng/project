@@ -76,4 +76,73 @@ class PreviewModel extends Model
             SUM(`7/31/1970`) AS jul,SUM(`8/31/1970`) AS aug,SUM(`9/30/1970`) AS sep,SUM(`10/31/1970`) AS oct,SUM(`11/30/1970`) AS nov,SUM(`12/31/1970`) AS `dec`")
         ->where('version_id', $versionId)->groupby('state')->get()->getResultArray();  
     }
+    public function getScatterData($versionId)
+{
+    $builder = $this->builder();
+    $rows = $builder->select("state,SUM(`1/31/1970` + `2/28/1970` + `3/31/1970` + `4/30/1970` +
+                `5/31/1970` + `6/30/1970` + `7/31/1970` + `8/31/1970` +
+                `9/30/1970` + `10/31/1970` + `11/30/1970` + `12/31/1970`) AS total")->where('version_id', $versionId)->groupBy('state')->get()->getResultArray();
+
+    $scatter = [];
+    $xIndex = 1;
+    foreach ($rows as $r) {
+        $scatter[] = ['x'=> $xIndex,
+                      'y'=> (float)$r['total'],
+                      'state' => $r['state']
+        ];
+        $xIndex++;
+    }
+
+    return $scatter;
+}
+public function getMixedChartData($versionId)
+{
+    $builder = $this->builder();
+
+    $rows = $builder->select("state, 
+                SUM(`1/31/1970`) AS jan_value, 
+                SUM(`2/28/1970`) AS feb_value")
+        ->where('version_id', $versionId)
+        ->groupBy('state')
+        ->orderBy('state', 'ASC')
+        ->get()
+        ->getResultArray();
+
+    if (empty($rows)) {
+        return [
+            'status' => 'error',
+            'message' => 'No data found for mixed chart.'
+        ];
+    }
+
+    $labels = array_column($rows, 'state');
+    $jan_values = array_map('floatval', array_column($rows, 'jan_value'));
+    $feb_values = array_map('floatval', array_column($rows, 'feb_value'));
+
+    return [
+        'status' => 'success',
+        'labels' => $labels,
+        'datasets' => [
+            [
+                'type' => 'bar',
+                'label' => 'January (Bar)',
+                'data' => $jan_values,
+                'borderWidth' => 1,
+                'yAxisID' => 'y'
+            ],
+            [
+                'type' => 'pie',
+                'label' => 'February',
+                'data' => $feb_values,
+                'borderWidth' => 2,
+                'fill' => false,
+                'tension' => 0.3,
+                'yAxisID' => 'y1'
+            ]
+        ]
+    ];
+}
+
+
+
 }

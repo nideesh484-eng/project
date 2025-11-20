@@ -34,15 +34,21 @@
 
 <script>
 $(function() {
+  $.validator.addMethod("emailonly", function(value,element){
+    return this.optional(element)|| /^[\w]+@[gmail|yahoo|outlook]+\.[a-z]{2,}$/.test(value);
+  }, "Please enter a valid email adddress.");
+  $.validator.addMethod("passwordd", function(value,element){
+    return this.optional(element)||  /^[0-9]{4}$/.test(value);
+  }, "Password must be at 4 characters long.");
   $('#loginForm').validate({
     rules: {
       email: {
         required: true,
-        email: true
+        emailonly: true
       },
       password: {
         required: true,
-        minlength: 3
+        passwordd:true
       }
     },
     messages: {
@@ -52,7 +58,7 @@ $(function() {
       },
       password: {
         required: 'Please enter your password',
-        minlength: 'Password must be at least 3 characters long'
+       
       }
     },
     errorElement: 'div',

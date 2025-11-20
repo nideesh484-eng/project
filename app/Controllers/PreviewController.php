@@ -2,22 +2,47 @@
 namespace App\Controllers;
 use App\Models\PreviewModel;
 use App\Models\VersionModel;
+use App\Models\ChartModel;
+
 
 class PreviewController extends BaseController
 {
     public function show($versionId)
     {
-        $versionModel = new VersionModel();
-        $version=$versionModel->find($versionId);
+        $versionModel  = new VersionModel();
+        $previewModel  = new PreviewModel();
+        $chartModel    = new ChartModel();
 
+        $version = $versionModel->find($versionId);
         if (!$version) {
             return redirect()->to('/versions')->with('error', 'Version not found');
         }
 
-        return view('preview_page', ['version' => $version]);
+        $csvPath = FCPATH . 'uploads/' . $version['import_file'];
+        if (empty($previewModel->getPreviewData($versionId))) {
+
+            $handle = fopen($csvPath, 'r');
+            $header = fgetcsv($handle);
+            $rows = [];
+
+            while (($data = fgetcsv($handle)) !== false) {
+                $rows[] = array_combine($header, $data);
+            }
+            fclose($handle);
+
+            $previewModel->insertPreviewData($versionId, $rows);
+        }
+
+        $chartTypeRow = $chartModel->find($version['chart_type']);
+        $chartType    = $chartTypeRow['chart_type'];
+
+        return view('preview_page', [
+            'version'   => $version,
+            'chartType' => $chartType
+        ]);
     }
 
-    public function loadData($versionId)
+    /*public function loadData($versionId)
     {
         $request = service('request');
         $previewModel = new PreviewModel();
@@ -69,10 +94,9 @@ class PreviewController extends BaseController
             'recordsFiltered' => $filteredRecords,
             'data' => $data
         ]);
-    }
+    }*/
 
-    public function download($versionId)
-{
+    public function download($versionId){
     $request = service('request');
     $db = \Config\Database::connect();
 
@@ -123,10 +147,22 @@ public function chart($versionId)
 
     return view('chart_view', ['version' => $version]);
 }
-public function chartData($versionId)
-{
+
+        public function chartData($versionId)
+    {
+        $previewModel = new PreviewModel();
+        $version      = (new VersionModel())->find($versionId);
+        $chartTypeRow = (new ChartModel())->find($version['chart_type']);
+        $chartType    = $chartTypeRow['chart_type'];
+        if ($chartType === 'scatter') {
+            return $this->response->setJSON($previewModel->getScatterData($versionId));
+        }
+        return $this->response->setJSON($previewModel->getMonthly($versionId));
+    }
+    public function getMixedChartData($versionId){
     $previewModel = new PreviewModel();
-    $result = $previewModel->getMonthly($versionId);
-    return $this->response->setJSON($result);
-}
+    $data = $previewModel->getMixedChartData($versionId);
+
+    return $this->response->setJSON($data);
+    }
 }

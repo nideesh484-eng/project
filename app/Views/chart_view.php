@@ -7,8 +7,7 @@
     <link rel="stylesheet" href="<?= base_url('css/bootstrap.min.css') ?>">
 </head>
 <body class="p-4">
-
-<a href="<?= base_url('preview/' . $version['id']); ?>" class="btn btn-secondary mb-3">Back</a>
+ <a href="<?= base_url('dashboard') ?>" class="btn btn-secondary">Back</a>
 <h4>State-wise Monthly Chart for: <?= esc($version['version_name']) ?></h4>
 <hr>
 

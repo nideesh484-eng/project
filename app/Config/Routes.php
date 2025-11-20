@@ -28,6 +28,8 @@ $routes->get('preview/(:num)', 'PreviewController::show/$1');
 $routes->get('preview/load/(:num)', 'PreviewController::loadData/$1');
 $routes->get('/preview/chart/(:num)', 'PreviewController::chart/$1');
 $routes->get('/preview/chartData/(:num)', 'PreviewController::chartData/$1');
+$routes->get('preview/mixedchart/(:num)', 'PreviewController::getMixedChartData/$1');
+
 
 
 $routes->get('preview/download/(:num)', 'PreviewController::download/$1');

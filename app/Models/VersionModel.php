@@ -22,12 +22,12 @@ class VersionModel extends Model
         $builder->where('versions.status !=', 'Deleted');
         $builder->orderBy('versions.id', 'DESC');
         $query = $builder->get();
-        return $query->getResult();
+        return $query->getResultArray();
     }
 
     public function addVersion($data)
     {
-        $data['status'] = 'Active';
+        $data['status'] = 'InActive';
         $builder = $this->builder();
         $builder->insert($data);
         return $this->db->insertID();

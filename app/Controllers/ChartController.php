@@ -57,8 +57,10 @@ if ($exists) {
 }
 
     }
+
     public function dropdown(){
         $model = new ChartModel();
-        return $this->response->setJSON($model->getActive());
+        $data=$model->getActive();
+        return $this->response->setJSON($data);
     }
 }

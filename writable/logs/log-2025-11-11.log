@@ -1,0 +1,368 @@
+CRITICAL - 2025-11-11 06:23:09 --> ErrorException: Undefined array key "chart_type_id"
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 40.
+ 1 APPPATH/Controllers/PreviewController.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 06:23:21 --> ErrorException: Undefined array key "chart_type_id"
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 40.
+ 1 APPPATH/Controllers/PreviewController.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 06:23:24 --> ErrorException: Undefined array key "chart_type_id"
+[Method: GET, Route: preview/1]
+in APPPATH/Controllers/PreviewController.php on line 40.
+ 1 APPPATH/Controllers/PreviewController.php(40): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 06:23:41 --> ErrorException: Undefined variable $chartType
+[Method: GET, Route: preview/1]
+in APPPATH/Views/preview_page.php on line 60.
+ 1 APPPATH/Views/preview_page.php(60): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(226): include('/var/www/php73-app/Task/app/Views/preview_page.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/PreviewController.php(38): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 06:23:41 --> ErrorException: Undefined variable $chartType
+[Method: GET, Route: preview/1]
+in APPPATH/Views/preview_page.php on line 60.
+ 1 APPPATH/Views/preview_page.php(60): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(226): include('/var/www/php73-app/Task/app/Views/preview_page.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/PreviewController.php(38): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 06:23:42 --> ErrorException: Undefined variable $chartType
+[Method: GET, Route: preview/1]
+in APPPATH/Views/preview_page.php on line 60.
+ 1 APPPATH/Views/preview_page.php(60): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(226): include('/var/www/php73-app/Task/app/Views/preview_page.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/PreviewController.php(38): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 06:23:42 --> ErrorException: Undefined variable $chartType
+[Method: GET, Route: preview/1]
+in APPPATH/Views/preview_page.php on line 60.
+ 1 APPPATH/Views/preview_page.php(60): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(226): include('/var/www/php73-app/Task/app/Views/preview_page.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/PreviewController.php(38): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 06:23:44 --> ErrorException: Undefined variable $chartType
+[Method: GET, Route: preview/1]
+in APPPATH/Views/preview_page.php on line 60.
+ 1 APPPATH/Views/preview_page.php(60): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/View/View.php(226): include('/var/www/php73-app/Task/app/Views/preview_page.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render()
+ 5 APPPATH/Controllers/PreviewController.php(38): view()
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 06:25:19 --> ErrorException: Undefined array key "chart_type_id"
+[Method: GET, Route: preview/1]
+in APPPATH/Controllers/PreviewController.php on line 42.
+ 1 APPPATH/Controllers/PreviewController.php(42): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 06:25:47 --> ErrorException: Undefined array key "chart_type_id"
+[Method: GET, Route: preview/1]
+in APPPATH/Controllers/PreviewController.php on line 42.
+ 1 APPPATH/Controllers/PreviewController.php(42): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 06:25:54 --> ErrorException: Undefined array key "chart_type_id"
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 42.
+ 1 APPPATH/Controllers/PreviewController.php(42): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 07:23:08 --> Error: Class "App\Controllers\ChartModel" not found
+[Method: GET, Route: preview/1]
+in APPPATH/Controllers/PreviewController.php on line 12.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 07:23:09 --> Error: Class "App\Controllers\ChartModel" not found
+[Method: GET, Route: preview/1]
+in APPPATH/Controllers/PreviewController.php on line 12.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 07:23:16 --> Error: Class "App\Controllers\ChartModel" not found
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 12.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 07:23:21 --> Error: Class "App\Controllers\ChartModel" not found
+[Method: GET, Route: preview/1]
+in APPPATH/Controllers/PreviewController.php on line 12.
+ 1 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 2 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 07:31:22 --> Error: Call to a member function groupby() on string
+[Method: GET, Route: preview/chartData/2]
+in APPPATH/Models/PreviewModel.php on line 100.
+ 1 APPPATH/Controllers/PreviewController.php(160): App\Models\PreviewModel->getScatterData()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->chartData()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 07:31:22 --> Error: Call to a member function groupby() on string
+[Method: GET, Route: preview/chartData/2]
+in APPPATH/Models/PreviewModel.php on line 100.
+ 1 APPPATH/Controllers/PreviewController.php(160): App\Models\PreviewModel->getScatterData()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->chartData()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 14:04:35 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 37.
+ 1 APPPATH/Controllers/PreviewController.php(37): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 14:05:22 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 37.
+ 1 APPPATH/Controllers/PreviewController.php(37): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 14:05:24 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 37.
+ 1 APPPATH/Controllers/PreviewController.php(37): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 14:05:25 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 37.
+ 1 APPPATH/Controllers/PreviewController.php(37): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 14:05:26 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 37.
+ 1 APPPATH/Controllers/PreviewController.php(37): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 14:05:26 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 37.
+ 1 APPPATH/Controllers/PreviewController.php(37): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 14:05:26 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 37.
+ 1 APPPATH/Controllers/PreviewController.php(37): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 14:05:27 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 37.
+ 1 APPPATH/Controllers/PreviewController.php(37): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 14:05:27 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 37.
+ 1 APPPATH/Controllers/PreviewController.php(37): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 14:05:27 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 37.
+ 1 APPPATH/Controllers/PreviewController.php(37): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 14:05:27 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 37.
+ 1 APPPATH/Controllers/PreviewController.php(37): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 14:05:27 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 37.
+ 1 APPPATH/Controllers/PreviewController.php(37): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 14:05:28 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 37.
+ 1 APPPATH/Controllers/PreviewController.php(37): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 14:05:52 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: preview/2]
+in APPPATH/Controllers/PreviewController.php on line 37.
+ 1 APPPATH/Controllers/PreviewController.php(37): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')
+CRITICAL - 2025-11-11 14:06:00 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: preview/5]
+in APPPATH/Controllers/PreviewController.php on line 37.
+ 1 APPPATH/Controllers/PreviewController.php(37): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\PreviewController->show()
+ 3 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 4 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/var/www/php73-app/Task/public/index.php')

@@ -119,7 +119,7 @@ class VersionController extends BaseController {
         $versionName = $this->request->getPost('version_name');
         $id = $this->request->getPost('id');
 
-        $model = new \App\Models\VersionModel();
+        $model = new VersionModel();
 
         $builder = $model->builder();
         $builder->where('version_name', $versionName);
