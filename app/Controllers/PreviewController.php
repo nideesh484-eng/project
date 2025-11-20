@@ -100,7 +100,7 @@ class PreviewController extends BaseController
     $request = service('request');
     $db = \Config\Database::connect();
 
-    $start = intval($request->getGet('start'));
+    $start = intval($request->getGet('start')); ;
     $length = intval($request->getGet('length'));
     $searchValue = $request->getGet('search') ?? '';
 
